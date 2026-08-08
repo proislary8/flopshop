@@ -127,3 +127,4 @@ UPDATE profiles SET role = 'delivery' WHERE email = 'partner@gmail.com';
 <br />
 <sub>FlopShop — Midnight Cravings. Delivered.</sub>
 </div>
+
